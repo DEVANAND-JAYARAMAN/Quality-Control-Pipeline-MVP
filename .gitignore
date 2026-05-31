@@ -1,0 +1,22 @@
+# Node
+node_modules/
+
+# React/Vite/Next builds
+dist/
+build/
+.next/
+
+# Environment files
+.env
+.env.local
+
+# Logs
+*.log
+
+# Python
+__pycache__/
+*.pyc
+
+# IDE
+.vscode/
+.idea/
